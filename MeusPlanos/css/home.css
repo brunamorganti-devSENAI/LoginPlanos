@@ -1,0 +1,31 @@
+.cont{
+    
+    width: 100dvw;
+    height: 100dvh;
+    background-color: rgb(85, 133, 133);
+    text-align: center;
+    
+}
+
+.cont-principal{
+    margin-top: 10dvh;
+    display: flex;
+    justify-content: center;
+}
+.cont-principal h2{
+    width: 50%;
+}
+
+nav{
+    display: flex;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    background-color: black;
+    height: 10dvH;
+    align-items: center;
+}
+
+a{
+    color: white;
+};
